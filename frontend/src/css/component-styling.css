@@ -1,0 +1,7 @@
+.btn-primary {
+    @apply flex flex-row items-center gap-2 text-xs font-bold text-(--color-canvas) bg-(--color-violet) px-4 py-2 rounded-lg hover:bg-(--color-violet-deep);
+}
+
+.btn-secondary {
+    @apply flex flex-row items-center gap-2 text-xs font-bold text-(--color-ink) hover:text-(--color-violet-deep) border border-(--color-muted) hover:border-(--color-violet)/50 bg-(--canvas) px-4 py-2 rounded-lg hover:bg-(--color-violet)/5;
+}
